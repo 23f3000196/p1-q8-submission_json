@@ -1,0 +1,6 @@
+{
+  "prompt": "Conceptual editorial image illustrating Simpson’s Paradox using a surreal landscape. Two separate paths on the left and right sides of the image both clearly slope upward as they move forward, with travelers climbing them successfully. However, in the center foreground where the two paths merge into one, the combined path visually slopes downward, with travelers appearing to descend, contradicting the individual trends. Minimalist, Escher-like composition. No text, no labels, no symbols, no charts.",
+  "model": "Gemini Image Generation",
+  "paradox": "Simpson’s Paradox",
+  "visual_logic": "Two paths rise individually but merge into a single descending path, showing how separate positive trends reverse when combined."
+}
